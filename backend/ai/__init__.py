@@ -1,0 +1,1 @@
+"""ScamShield server-side AI prompt, schema, and Gemini analyzer package."""
